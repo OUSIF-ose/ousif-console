@@ -1,5 +1,7 @@
 # OUSIF Console
 
+> **已迁移**：本仓库已连同完整提交历史并入 [ousif-connector-core](https://github.com/OUSIF-ose/ousif-connector-core) 的 [`apps/console`](https://github.com/OUSIF-ose/ousif-connector-core/tree/main/apps/console) 目录，后续开发、Issue 和 PR 都在那里进行。本仓库不再更新，以下内容仅供追溯。
+
 > OUSIF 连接器中台的 React＋TypeScript 控制台，面向模拟联调、接入评审和开发者大会演示。
 
 ## 功能
@@ -63,6 +65,8 @@ VITE_BASE=/ousif-lab/ npm run build
 
 <!-- OUSIF-ENGLISH-SECTION -->
 ## English
+
+> **Moved:** this repository has been merged, with its full commit history, into [`apps/console`](https://github.com/OUSIF-ose/ousif-connector-core/tree/main/apps/console) of [ousif-connector-core](https://github.com/OUSIF-ose/ousif-connector-core). Development, issues and pull requests continue there. This repository is no longer updated; the content below is kept for reference only.
 
 > English companion for international contributors. The Chinese text above is the working source of truth; this section is maintained in sync with it.
 
